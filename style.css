@@ -1,0 +1,749 @@
+
+/* =================================
+   NAVBAR CSS
+================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+}
+
+.navbar {
+    width: 100%;
+    padding: 20px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #ffffff;
+}
+
+/* LOGO */
+
+.logo h2 {
+    font-size: 28px;
+    color: #222;
+}
+
+.logo span {
+    color: #ff6b35;
+}
+
+/* NAV LINKS */
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 35px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #333;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.nav-links a:hover {
+    color: #ff6b35;
+}
+
+/* ORDER BUTTON */
+
+.order-btn {
+    text-decoration: none;
+    background-color: #ff6b35;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+.order-btn:hover {
+    background-color: #e85420;
+}
+
+
+/* =================================
+   NAVBAR MEDIA QUERY
+================================= */
+
+@media (max-width: 768px) {
+
+    .navbar {
+        padding: 20px 5%;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .nav-links {
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .nav-links a {
+        font-size: 14px;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .navbar {
+        padding: 20px 5%;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .nav-links {
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .nav-links a {
+        font-size: 14px;
+    }
+
+}
+
+
+/* =================================
+   HERO SECTION CSS
+================================= */
+
+.hero {
+    width: 100%;
+    min-height: 550px;
+    padding: 60px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    background-color: #fff8f3;
+}
+
+/* HERO CONTENT */
+
+.hero-content {
+    width: 50%;
+}
+
+.hero-content h4 {
+    color: #ff6b35;
+    font-size: 16px;
+    margin-bottom: 20px;
+    letter-spacing: 2px;
+}
+
+.hero-content h1 {
+    font-size: 48px;
+    line-height: 1.2;
+    color: #222;
+    margin-bottom: 20px;
+}
+
+.hero-content h1 span {
+    color: #ff6b35;
+}
+
+.hero-content p {
+    font-size: 16px;
+    color: #666;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+/* HERO BUTTONS */
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+}
+
+.hero-btn {
+    text-decoration: none;
+    background-color: #ff6b35;
+    color: white;
+    padding: 14px 28px;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+.menu-btn {
+    text-decoration: none;
+    color: #ff6b35;
+    border: 2px solid #ff6b35;
+    padding: 12px 28px;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+/* HERO IMAGE */
+
+.hero-image {
+    width: 50%;
+}
+
+.hero-image img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 20px;
+}
+
+
+/* =================================
+   HERO SECTION MEDIA QUERY
+================================= */
+
+@media (max-width: 768px) {
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 50px 5%;
+    }
+
+    .hero-content {
+        width: 100%;
+    }
+
+    .hero-content h1 {
+        font-size: 34px;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .hero-image {
+        width: 100%;
+    }
+
+    .hero-image img {
+        height: 280px;
+    }
+
+}
+
+
+/* =================================
+   FOOD CATEGORIES CSS
+================================= */
+
+.categories {
+    width: 100%;
+    padding: 80px 8%;
+    background-color: #ffffff;
+}
+
+/* SECTION TITLE */
+
+.section-title {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.section-title h4 {
+    color: #ff6b35;
+    font-size: 15px;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.section-title h2 {
+    font-size: 36px;
+    color: #222;
+    margin-bottom: 12px;
+}
+
+.section-title p {
+    color: #777;
+    font-size: 16px;
+}
+
+/* CATEGORY CONTAINER */
+
+.category-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+/* CATEGORY CARD */
+
+.category-card {
+    text-align: center;
+    background-color: #fff8f3;
+    padding: 20px;
+    border-radius: 15px;
+    transition: 0.3s ease;
+    cursor: pointer;
+}
+
+.category-card img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin-bottom: 12px;
+}
+
+.category-card h3 {
+    font-size: 22px;
+    color: #222;
+    margin-bottom: 8px;
+}
+
+.category-card p {
+    color: #777;
+    font-size: 14px;
+}
+
+/* HOVER EFFECT */
+
+.category-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.10);
+}
+
+.category-card:hover h3 {
+    color: #ff6b35;
+}
+
+
+/* =================================
+   FOOD CATEGORIES MEDIA QUERY
+================================= */
+
+@media (max-width: 768px) {
+
+    .categories {
+        padding: 50px 5%;
+    }
+
+    .section-title h2 {
+        font-size: 28px;
+    }
+
+    .category-container {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+    }
+
+    .category-card {
+        padding: 12px;
+    }
+
+    .category-card img {
+        height: 140px;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .category-container {
+        grid-template-columns: 1fr;
+    }
+
+    .category-card img {
+        height: 200px;
+    }
+
+}
+
+
+/* =================================
+   POPULAR FOODS CSS
+================================= */
+
+.popular-foods {
+    width: 100%;
+    padding: 80px 8%;
+    background-color: #fff8f3;
+}
+
+/* FOOD CONTAINER */
+
+.food-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+/* FOOD CARD */
+
+.food-card {
+    background-color: #ffffff;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.06);
+    transition: 0.3s ease;
+}
+
+.food-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.12);
+}
+
+/* FOOD IMAGE */
+
+.food-card img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+}
+
+/* FOOD INFO */
+
+.food-info {
+    padding: 18px;
+}
+
+.food-info h3 {
+    font-size: 20px;
+    color: #222;
+    margin-bottom: 10px;
+}
+
+.food-info p {
+    font-size: 14px;
+    color: #777;
+    line-height: 1.6;
+    min-height: 45px;
+}
+
+/* PRICE AND RATING */
+
+.food-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 18px 0;
+}
+
+.food-bottom h4 {
+    color: #ff6b35;
+    font-size: 22px;
+}
+
+.food-bottom span {
+    font-size: 14px;
+    color: #555;
+}
+
+/* ADD TO CART BUTTON */
+
+.food-info button {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    background-color: #ff6b35;
+    color: white;
+    font-size: 15px;
+    font-weight: bold;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.food-info button:hover {
+    background-color: #e85420;
+}
+
+
+/* =================================
+   POPULAR FOODS MEDIA QUERY
+================================= */
+
+@media (max-width: 992px) {
+
+    .food-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .popular-foods {
+        padding: 50px 5%;
+    }
+
+    .food-container {
+        grid-template-columns: 1fr;
+    }
+
+    .food-card img {
+        height: 220px;
+    }
+
+}
+
+
+/* =================================
+   CONTACT SECTION CSS
+================================= */
+
+.contact {
+    width: 100%;
+    padding: 80px 8%;
+    background-color: #fff8f3;
+}
+
+/* CONTACT CONTAINER */
+
+.contact-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 50px;
+    margin-top: 45px;
+}
+
+/* CONTACT INFORMATION */
+
+.contact-info {
+    width: 45%;
+}
+
+.contact-info h3 {
+    font-size: 28px;
+    color: #222;
+    margin-bottom: 15px;
+}
+
+.contact-info > p {
+    color: #777;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+.contact-item {
+    margin-bottom: 25px;
+}
+
+.contact-item h4 {
+    color: #ff6b35;
+    font-size: 18px;
+    margin-bottom: 8px;
+}
+
+.contact-item p {
+    color: #555;
+    font-size: 15px;
+}
+
+/* CONTACT FORM */
+
+.contact-form {
+    width: 55%;
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.06);
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 14px;
+    margin-bottom: 18px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    outline: none;
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    border-color: #ff6b35;
+}
+
+.contact-form textarea {
+    resize: vertical;
+}
+
+/* SUBMIT BUTTON */
+
+.contact-form button {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    background-color: #ff6b35;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.contact-form button:hover {
+    background-color: #e85420;
+}
+
+
+/* =================================
+   CONTACT SECTION MEDIA QUERY
+================================= */
+
+@media (max-width: 768px) {
+
+    .contact {
+        padding: 50px 5%;
+    }
+
+    .contact-container {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .contact-info,
+    .contact-form {
+        width: 100%;
+    }
+
+    .contact-form {
+        padding: 20px;
+    }
+
+}
+
+
+/* =================================
+   FOOTER CSS
+================================= */
+
+.footer {
+    width: 100%;
+    padding: 60px 8% 20px;
+    background-color: #222222;
+    color: #ffffff;
+}
+
+/* FOOTER CONTAINER */
+
+.footer-container {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1.5fr;
+    gap: 40px;
+}
+
+/* FOOTER LOGO */
+
+.footer-logo {
+    font-size: 28px;
+    margin-bottom: 20px;
+    color: #ffffff;
+}
+
+.footer-logo span {
+    color: #ff6b35;
+}
+
+/* FOOTER BOX */
+
+.footer-box h3 {
+    font-size: 20px;
+    margin-bottom: 22px;
+    color: #ff6b35;
+}
+
+.footer-box p {
+    color: #cccccc;
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 12px;
+}
+
+.footer-box ul {
+    list-style: none;
+}
+
+.footer-box ul li {
+    margin-bottom: 14px;
+}
+
+.footer-box ul li a {
+    text-decoration: none;
+    color: #cccccc;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.footer-box ul li a:hover {
+    color: #ff6b35;
+    padding-left: 5px;
+}
+
+/* SOCIAL MEDIA */
+
+.footer-social {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin: 45px 0 25px;
+    flex-wrap: wrap;
+}
+
+.footer-social a {
+    text-decoration: none;
+    color: #ffffff;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.footer-social a:hover {
+    color: #ff6b35;
+}
+
+/* COPYRIGHT */
+
+.footer-bottom {
+    border-top: 1px solid #444444;
+    padding-top: 20px;
+    text-align: center;
+}
+
+.footer-bottom p {
+    color: #aaaaaa;
+    font-size: 14px;
+}
+
+
+/* =================================
+   FOOTER MEDIA QUERY
+================================= */
+
+@media (max-width: 992px) {
+
+    .footer-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width: 576px) {
+
+    .footer {
+        padding: 45px 5% 20px;
+    }
+
+    .footer-container {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .footer-social {
+        gap: 15px;
+    }
+
+}
